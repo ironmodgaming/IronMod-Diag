@@ -1,0 +1,94 @@
+﻿Familia,Se?al,Lectura,Punto TOP documental,Punto BOTTOM documental,P?gina de esquema,ID documental
+Entrada y espera,1.95V_EVER,ADC,C7010 / pad 1,C7029 / pad 1,25,Net170
+Entrada y espera,12V_MAIN,ADC,C7113 / pad 2,C7087 / pad 1,25,Net36
+Entrada y espera,12V_MAIN - rama L7301,ADC,L7301 / pad 2,C7313 / pad 1,27,Net16
+Entrada y espera,12V_MAIN - rama L7302,ADC,L7302 / pad 2,C7315 / pad 1,27,Net19
+Entrada y espera,2.08V_MAIN,ADC,CL7144 / pad 1,C7101 / pad 1,26,Net365
+Entrada y espera,5V_EVER,ADC,C3636 / pad 1,C7042 / pad 1,25,Net8
+Entrada y espera,5V_MAIN,ADC,C7134 / pad 1,R7107 / pad 2,26,Net10
+Entrada y espera,/AC_POW_FAIL,Digital,,R5113 / pad 1,"20, 21",Net255
+Entrada y espera / Southbridge y reloj,/POWER_BTN,Digital,,R5103 / pad 2,"20, 21",Net261
+Entrada y espera / Southbridge y reloj,/SSB_RESET,Digital,,CL7004 / pad 1,25,Net262
+Flash y NAND,0.8V_FC_VDD,ADC,,C7506 / pad 2,28,Net221
+Flash y NAND,1.2V_FC_VDDQFIO,ADC,R4203 / pad 1,C4009 / pad 1,16,Net226
+Flash y NAND,1.2V_FC_VDDQMIO,ADC,R4049 / pad 2,C7513 / pad 2,28,Net181
+Flash y NAND,1.8V_FC_AVDD,ADC,,C7509 / pad 2,28,Net224
+Flash y NAND,1.8V_FC_AVDD18,ADC,C4065 / pad 1,C4066 / pad 2,16,Net223
+Flash y NAND,1.8V_FC_AVDD_PCIE,ADC,C4072 / pad 2,C4063 / pad 2,16,Net222
+Flash y NAND,2.5V_NAND_VCC,ADC,C4203 / pad 1,C7514 / pad 2,28,Net229
+Flash y NAND,3.3V_FC_VDDQ_MISC,ADC,,C7523 / pad 2,28,Net225
+Flash y NAND,5V_ACPI_FC,ADC,F7502 / pad 2,R7510 / pad 2,28,Net361
+Flash y NAND,/FC_RESET,Digital,,R4006 / pad 1,"16, 20",Net379
+HDMI,0.9V_HDMI,ADC,CL7030 / pad 1,C3001 / pad 1,25,Net5
+HDMI,0.9V_HDMI_ANA_RX,ADC,C3008 / pad 2,FB3005 / pad 1,13,Net110
+HDMI,0.9V_HDMI_ANA_TX,ADC,C3031 / pad 1,FB3004 / pad 2,13,Net3
+HDMI,0.9V_HDMI_SB,ADC,CL7029 / pad 1,C3016 / pad 1,25,Net111
+HDMI,1.8V_HDMI,ADC,R3021 / pad 2,CL7028 / pad 1,25,Net6
+HDMI,1.8V_HDMI_ANA_RX,ADC,C3007 / pad 2,FB3001 / pad 2,13,Net109
+HDMI,1.8V_HDMI_ANA_TX,ADC,C3030 / pad 1,FB3002 / pad 2,13,Net2
+HDMI,1.8V_HDMI_POWER,ADC,C3026 / pad 2,FB3003 / pad 2,13,Net4
+HDMI,5V_HDMI,ADC,C3034 / pad 2,CL7027 / pad 1,25,Net7
+HDMI,/HDMI_IRQ,Digital,,R5114 / pad 1,"13, 20, 21",Net248
+HDMI,/HDMI_RESET,Digital,,R3001 / pad 1,"13, 20",Net270
+HDMI,PSW_HDMI_5V,Digital,CL7003 / pad 1,,"20, 25",Net452
+HDMI,PSW_HDMI_MAIN,Digital,CL7025 / pad 1,,"20, 25",Net510
+Memoria,0.6V_DDR4_VTT,ADC,C7522 / pad 2,R4101 / pad 2,28,Net183
+Memoria,0.85V_SOC_VMEMP,ADC,C7209 / pad 2,C1110 / pad 2,26,Net74
+Memoria,1.35V_G6_VMEMIO,ADC,C7199 / pad 1,C7210 / pad 2,26,Net67
+Memoria,1.35V_G6_VMEMIO,ADC,R2107 / pad 2,R1040 / pad 1,7,Net72
+Memoria,1.8V_G6_MEMVPP,ADC,CL7142 / pad 1,,26,Net1653
+Memoria,2.5V_DDR4_VPP,ADC,C7521 / pad 2,C4106 / pad 2,28,Net182
+SSD M.2,1.8V_M2_VDD,ADC,CL7554 / pad 1,,28,Net1187
+SSD M.2,3.3V_M2_VDD,ADC,R4506 / pad 1,C7557 / pad 1,28,Net39
+SSD M.2,PSW_M2,Digital,,CL7550 / pad 1,"20, 28",Net517
+SoC y VRM,0.75V_SOC_VCR_S5,ADC,R7127 / pad 2,CL7117 / pad 1,26,Net106
+SoC y VRM,0.75V_SOC_VDDP,ADC,,CL7116 / pad 1,26,Net107
+SoC y VRM,1.0V_SOC_VCORE,ADC,R7340 / pad 1,C7357 / pad 2,27,Net108
+SoC y VRM,1.0V_SOC_VGFX,ADC,R7362 / pad 1,C7415 / pad 2,27,Net73
+SoC y VRM,1.0V_SOC_VSOC,ADC,C7211 / pad 2,C7204 / pad 1,26,Net476
+SoC y VRM,1.0V_SOC_VSOC,ADC,R7201 / pad 1,C1107 / pad 2,7,Net75
+SoC y VRM,1.8V_SOC_V18_S5,ADC,C7115 / pad 1,CL7114 / pad 1,26,Net76
+SoC y VRM,1.8V_SOC_VDDA,ADC,CL7143 / pad 1,R1903 / pad 1,26,Net13
+SoC y VRM,3.3V_SOC_V33_S5,ADC,R3501 / pad 1,CL7115 / pad 1,26,Net62
+SoC y VRM,3.3V_VRM,ADC,R7325 / pad 1,C7114 / pad 2,26,Net11
+SoC y VRM,5V_ACPI_SOC,ADC,F7001 / pad 2,R7187 / pad 2,25,Net179
+SoC y VRM,/SOC_RESET,Digital,C1002 / pad 2,,"6, 20",Net1454
+SoC y VRM,/SOC_VRM_HOT,Digital,,R7319 / pad 2,"20, 27",Net433
+SoC y VRM,/VDDNB_VRM_POWFAIL,Digital,R7317 / pad 1,,"20, 27",Net1270
+SoC y VRM,/VDD_VRM_POW_FAIL,Digital,R7318 / pad 1,,"20, 27",Net1271
+SoC y VRM,DCDC_PGOOD,Digital,CL7110 / pad 1,R5108 / pad 1,"21, 26",Net250
+SoC y VRM,PSW_MDCDC,Digital,R7101 / pad 2,CL7102 / pad 1,"20, 26",Net511
+SoC y VRM,PSW_MSOC_PGA,Digital,R7223 / pad 1,CL7139 / pad 1,"20, 26",Net545
+SoC y VRM,PSW_MSOC_PGC,Digital,C7142 / pad 2,CL7136 / pad 1,"20, 26, 27",Net376
+SoC y VRM,SOC_PG,Digital,,,"26, 27",EDM-010/esquema/SOC_PG
+SoC y VRM,SOC_PWROK,Digital,R7477 / pad 1,JL1908 / pad 1,"20, 27",Net1272
+SoC y VRM,SOC_PWROK_S5,Digital,C1001 / pad 2,,"6, 20",Net1455
+SoC y VRM / Memoria,PSW_MSOC_PGB,Digital,CL7135 / pad 1,,"20, 26",Net520
+Southbridge y reloj,1.15V_SS_PG1,ADC,C7032 / pad 2,C5002 / pad 2,25,Net153
+Southbridge y reloj,1.15V_SS_PG2,ADC,C7016 / pad 1,FB5005 / pad 1,25,Net459
+Southbridge y reloj,1.15V_SS_PG3_SATA0,ADC,,C5042 / pad 2,20,Net161
+Southbridge y reloj,1.15V_SS_PG3_SATA1,ADC,,C5011 / pad 2,20,Net146
+Southbridge y reloj,1.8V_SS_PG1,ADC,,C7023 / pad 1,25,Net242
+Southbridge y reloj,1.8V_SS_PG1_CLK,ADC,,C5004 / pad 1,20,Net143
+Southbridge y reloj,3.3V_SS_BAT_PG0,ADC,,C5054 / pad 1,20,Net156
+Southbridge y reloj,3.3V_SS_GBE_PG3,ADC,,C5016 / pad 2,20,Net145
+Southbridge y reloj,3.3V_SS_PG1,ADC,C7033 / pad 1,R3523 / pad 1,25,Net9
+Southbridge y reloj,3.3V_SS_PG1_XTAL,ADC,C7017 / pad 1,CL7016 / pad 1,25,Net461
+Southbridge y reloj,3.3V_SS_PG2,ADC,C7021 / pad 1,R5145 / pad 2,25,Net235
+Southbridge y reloj,3.3V_SS_PG2_CLK,ADC,C7020 / pad 1,FB5008 / pad 1,25,Net460
+Southbridge y reloj,3.3V_SS_SATA_PG3,ADC,FB5004 / pad 2,C5010 / pad 2,20,Net147
+Southbridge y reloj,3.3V_SS_SUSB_PG3,ADC,FB5003 / pad 2,C5009 / pad 1,20,Net162
+Southbridge y reloj,5V_ACPI_SSB,ADC,F7003 / pad 2,R7019 / pad 2,25,Net166
+Southbridge y reloj / SSD M.2,PSW_SSB_1,Digital,CL7001 / pad 1,,"20, 25",Net524
+USB,5V_TC_VCONN,ADC,C7080 / pad 2,,25,Net540
+USB,5V_VBUS_USB0_1,ADC,R3624 / pad 2,C3610 / pad 1,14,Net544
+USB,5V_VBUS_USB1_0,ADC,R3623 / pad 2,C3609 / pad 1,15,Net125
+USB,5V_VBUS_USB1_1,ADC,R3630 / pad 2,C3629 / pad 1,15,Net130
+USB,PSW_PDC,Digital,,Q3504 / pad 1,"14, 20, 25",Net543
+USB,PSW_USB,Digital,Q3605 / pad 1,,"15, 20",Net1289
+Wi-Fi,1.8V_WIFI_PG1,ADC,C7070 / pad 2,,25,Net1244
+Wi-Fi,3.3V_WIFI_PG1,ADC,C5211 / pad 2,C7069 / pad 2,25,Net272
+Wi-Fi,5V_ACPI_WIFI,ADC,R7066 / pad 2,F7002 / pad 2,25,Net277
+Wi-Fi,/WM_HW_RESET,Digital,,R5120 / pad 2,"20, 22",Net243
+Wi-Fi,/WM_PERST,Digital,,R5119 / pad 2,"20, 22",Net245
+Wi-Fi,PG_3.3V_WIFI,Digital,R7051 / pad 1,,25,Net280
